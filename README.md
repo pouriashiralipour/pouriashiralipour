@@ -51,19 +51,6 @@ I build **scalable REST APIs**, **clean architectures**, and **production-ready 
 ![GitHub](https://img.shields.io/badge/GitHub-121011?style=for-the-badge&logo=github&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
----
-
-## 📊 GitHub Stats
-![](https://github-readme-stats.vercel.app/api?username=pouriA&theme=synthwave&hide_border=false&show_icons=true)
-![](https://nirzak-streak-stats.vercel.app/?user=pouriA&theme=synthwave&hide_border=false)
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=pouriA&theme=synthwave&hide_border=false&layout=compact)
-
----
-
-## 🏆 Top Contributed Repos
-![](https://github-contributor-stats.vercel.app/api?username=pouriashiralipour&limit=5&theme=dark&combine_all_yearly_contributions=true)
-
----
 
 ## 📬 Work with me
 If you’re looking for someone to build a **reliable backend**, design a **clean API**, or ship a **Flutter app**, feel free to reach out.
