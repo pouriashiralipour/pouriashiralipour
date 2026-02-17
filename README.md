@@ -1,6 +1,6 @@
 # 👋 Hi, I’m Pouria
 
-I'm a **Backend-focused Full-Stack Developer** specializing in **Python (Django/DRF)** and **Flutter** and Next.js / React.  
+I'm a **Backend-focused Full-Stack Developer** specializing in **Python (Django/DRF)** and **Flutter** and **Next.js/React**.  
 I build **scalable REST APIs**, **clean architectures**, and **production-ready mobile apps** with a strong focus on **performance, maintainability, and shipping**.
 
 📌 **Open to**: Freelance projects (contract) & Full-time roles  
