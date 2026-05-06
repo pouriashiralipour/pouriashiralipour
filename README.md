@@ -45,7 +45,6 @@ I build **scalable REST APIs**, **clean architectures**, and **production-ready 
 ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232a?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![tailwind](https://img.shields.io/badge/tailwind-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 
 ### Tooling
 ![Docker](https://img.shields.io/badge/Docker-0db7ed?style=for-the-badge&logo=docker&logoColor=white)
