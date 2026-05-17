@@ -29,7 +29,7 @@ I build **scalable REST APIs**, **clean architectures**, and **production-ready 
 
 ### Backend
 ![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Python](https://img.shields.io/badge/Go-3670A0?style=for-the-badge&logo=go&logoColor=ffdd54)
+![Go](https://img.shields.io/badge/Go-3670A0?style=for-the-badge&logo=go&logoColor=ffdd54)
 ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
 ![DRF](https://img.shields.io/badge/DRF-Django%20REST%20Framework-ff1709?style=for-the-badge&logo=django&logoColor=white)
 
