@@ -1,119 +1,113 @@
-<div align="center">
+ <div align="center">
 
-# Pouria Shirali Pour
+# Hi, I'm Pouria Shirali Pour 👋
 
-### Full-Stack Developer • Backend Engineer • Flutter Developer
+### Backend Engineer | Full-Stack Developer | Flutter Developer
 
-Building scalable backends, modern web apps, and production-ready mobile applications.
+I build scalable backend systems, modern web applications, and cross-platform mobile apps with a focus on clean architecture, maintainability, and performance.
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/pouriashiralipour)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/pouria.shirali)
 
 </div>
 
 ---
 
-## 🚀 About Me
+## About Me
 
-I’m a backend-focused full-stack developer with experience building scalable systems using:
+I'm a backend-focused full-stack developer passionate about building reliable, scalable, and maintainable software.
 
-- Python / Django / DRF / FastAPI
-- Go (Gin)
-- React / Next.js / TypeScript
-- Flutter / Dart
-- Docker / SQL / PostgreSQL / MySQL
+My primary focus is backend engineering, where I work on API development, database design, authentication, and system architecture. I also build modern web applications and cross-platform mobile apps, bringing products from backend services to user-facing interfaces.
 
-I enjoy designing clean architectures, writing maintainable code, and shipping reliable products with strong performance and developer experience.
+I enjoy solving complex engineering problems, designing clean architectures, and delivering production-ready software with a strong emphasis on performance and developer experience.
+
+- **Backend:** Python, Django, DRF, FastAPI, Go, Gin
+- **Frontend:** React, Next.js, TypeScript
+- **Mobile:** Flutter, Dart
+- **Infrastructure:** Docker, PostgreSQL, MySQL
 
 ---
 
-## 🧠 Core Expertise
+## Technical Skills
 
 ### Backend Engineering
-- REST API development
-- Authentication & authorization
-- Scalable backend architecture
-- Database design & optimization
-- Async workflows & integrations
-- Dockerized environments
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![DRF](https://img.shields.io/badge/DRF-A30000?style=flat-square&logo=django&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![Gin](https://img.shields.io/badge/Gin-008ECF?style=flat-square&logo=go&logoColor=white)
 
 ### Frontend Development
-- React & Next.js applications
-- Responsive UI implementation
-- TypeScript-based development
-- API integration & state management
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
 ### Mobile Development
-- Flutter application development
-- Clean architecture
-- API-driven mobile apps
-- Cross-platform delivery
+
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
+
+### Databases & DevOps
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 ---
 
-# 🛠 Tech Stack
+## Areas of Expertise
 
-## Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-
----
-
-## Backend
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![DRF](https://img.shields.io/badge/DRF-ff1709?style=for-the-badge&logo=django&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Gin](https://img.shields.io/badge/Gin-008ECF?style=for-the-badge&logo=go&logoColor=white)
+| Backend Engineering | Full-Stack Development | Mobile Development |
+| :--- | :--- | :--- |
+| RESTful API design | React & Next.js applications | Cross-platform Flutter apps |
+| Authentication & authorization | Responsive user interfaces | API-driven mobile architecture |
+| Database design & optimization | TypeScript-based development | Clean architecture |
+| Scalable system architecture | API integration & state management | Maintainable application structure |
+| Async workflows & integrations | End-to-end feature development | Production-ready delivery |
 
 ---
 
-## Frontend
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+## Current Focus
+
+- Building scalable and maintainable backend systems
+- Improving system architecture, performance, and reliability
+- Developing production-ready Flutter applications
+- Building modern full-stack applications with Next.js
 
 ---
 
-## Mobile
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+## Let's Work Together
 
----
+I'm open to opportunities where I can contribute to building reliable, scalable, and maintainable software.
 
-## Database & DevOps
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
----
-
-## 📌 Current Focus
-
-- Building scalable backend systems
-- Improving system architecture & performance
-- Shipping production-ready Flutter applications
-- Full-stack development with Next.js
-
----
-
-## 🤝 Open To
-
-- Freelance projects
-- Contract work
+- Freelance and contract projects
 - Full-time remote opportunities
-- Backend / Full-stack / Flutter roles
+- Backend engineering and full-stack development
+- Flutter application development
 
 ---
 
-## 📫 Contact
+## Connect With Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/pouriashiralipour)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/pouria.shirali)
+I'm always happy to connect with fellow developers, discuss engineering challenges, and explore interesting projects.
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/pouriashiralipour)
+[![Instagram](https://img.shields.io/badge/Follow_on_Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/pouria.shirali)
+
+</div>
 
 ---
 
 <div align="center">
 
-### Thanks for visiting my profile 🚀
+**Thanks for visiting my profile!** 🚀
 
 </div>
